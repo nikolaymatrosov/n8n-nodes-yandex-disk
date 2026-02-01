@@ -63,7 +63,7 @@ export const FILE_TYPE_TO_MEDIA_TYPE: Record<string, string | undefined> = {
 } as const;
 
 /**
- * Resource constants for Yandex360Disk node
+ * Resource constants for Yandex Disk node
  */
 export const RESOURCES = {
 	FILE: 'file',

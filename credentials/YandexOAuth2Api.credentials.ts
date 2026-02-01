@@ -1,11 +1,11 @@
 import type { IAuthenticateGeneric, Icon, ICredentialType, INodeProperties } from 'n8n-workflow';
 
-export class Yandex360OAuth2Api implements ICredentialType {
-	name = 'yandex360OAuth2Api';
+export class YandexOAuth2Api implements ICredentialType {
+	name = 'yandexOAuth2Api';
 
-	icon = 'file:yandex360.svg' as Icon;
+	icon = 'file:disk.svg' as Icon;
 
-	displayName = 'Yandex 360 OAuth2 API';
+	displayName = 'Yandex OAuth2 API';
 
 	documentationUrl = 'https://yandex.com/dev/id/doc/en/';
 
@@ -19,7 +19,7 @@ export class Yandex360OAuth2Api implements ICredentialType {
 			},
 			required: true,
 			default: '',
-			description: 'The OAuth token for accessing Yandex 360 API',
+			description: 'The OAuth token for accessing Yandex API',
 		},
 	];
 

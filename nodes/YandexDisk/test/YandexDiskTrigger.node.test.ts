@@ -1,4 +1,4 @@
-import { Yandex360DiskTrigger } from '../Yandex360DiskTrigger.node';
+import { YandexDiskTrigger } from '../YandexDiskTrigger.node';
 import type { IPollFunctions, ICredentialDataDecryptedObject } from 'n8n-workflow';
 import { NodeApiError } from 'n8n-workflow';
 
@@ -10,8 +10,8 @@ jest.mock('yd-sdk', () => ({
 // Import after mocking
 import { sdk } from 'yd-sdk';
 
-describe('Yandex360DiskTrigger', () => {
-	let node: Yandex360DiskTrigger;
+describe('YandexDiskTrigger', () => {
+	let node: YandexDiskTrigger;
 	let mockPollFunctions: Partial<IPollFunctions>;
 	let mockApi: any;
 	let mockStaticData: any;
@@ -19,7 +19,7 @@ describe('Yandex360DiskTrigger', () => {
 	beforeEach(() => {
 		jest.clearAllMocks();
 
-		node = new Yandex360DiskTrigger();
+		node = new YandexDiskTrigger();
 
 		mockApi = {
 			recent: jest.fn(),
@@ -36,7 +36,7 @@ describe('Yandex360DiskTrigger', () => {
 			} as ICredentialDataDecryptedObject),
 			getWorkflowStaticData: jest.fn().mockReturnValue(mockStaticData),
 			getMode: jest.fn().mockReturnValue('trigger'),
-			getNode: jest.fn().mockReturnValue({ name: 'Test Node', type: 'yandex360DiskTrigger' }),
+			getNode: jest.fn().mockReturnValue({ name: 'Test Node', type: 'yandexDiskTrigger' }),
 			helpers: {
 				returnJsonArray: jest.fn((items) => items.map((json: any) => ({ json }))),
 			} as any,
@@ -45,8 +45,8 @@ describe('Yandex360DiskTrigger', () => {
 
 	describe('Node Definition', () => {
 		it('should have correct basic properties', () => {
-			expect(node.description.displayName).toBe('Yandex 360 Disk Trigger');
-			expect(node.description.name).toBe('yandex360DiskTrigger');
+			expect(node.description.displayName).toBe('Yandex  Disk Trigger');
+			expect(node.description.name).toBe('yandexDiskTrigger');
 			expect(node.description.version).toBe(1);
 			expect(node.description.polling).toBe(true);
 		});
@@ -60,9 +60,9 @@ describe('Yandex360DiskTrigger', () => {
 			expect(node.description.outputs).toHaveLength(1);
 		});
 
-		it('should require yandex360OAuth2Api credentials', () => {
+		it('should require yandexOAuth2Api credentials', () => {
 			expect(node.description.credentials).toHaveLength(1);
-			expect(node.description.credentials?.[0].name).toBe('yandex360OAuth2Api');
+			expect(node.description.credentials?.[0].name).toBe('yandexOAuth2Api');
 			expect(node.description.credentials?.[0].required).toBe(true);
 		});
 

@@ -18,24 +18,24 @@ import {
 import { EVENTS, FILE_TYPES, FILE_TYPE_TO_MEDIA_TYPE, LOCATIONS, PARAMS } from './types';
 import type { IYandexDiskResource, IYandexDiskTriggerOptions } from './types';
 
-export class Yandex360DiskTrigger implements INodeType {
+export class YandexDiskTrigger implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Yandex 360 Disk Trigger',
-		name: 'yandex360DiskTrigger',
+		displayName: 'Yandex  Disk Trigger',
+		name: 'yandexDiskTrigger',
 		icon: 'file:disk.svg',
 		group: ['trigger'],
 		version: 1,
 		subtitle: '={{$parameter["event"]}}',
 		description: 'Starts the workflow when files or folders change in Yandex Disk',
 		defaults: {
-			name: 'Yandex 360 Disk Trigger',
+			name: 'Yandex  Disk Trigger',
 		},
 		polling: true,
 		inputs: [],
 		outputs: ['main'],
 		credentials: [
 			{
-				name: 'yandex360OAuth2Api',
+				name: 'yandexOAuth2Api',
 				required: true,
 			},
 		],
@@ -180,7 +180,7 @@ export class Yandex360DiskTrigger implements INodeType {
 
 		try {
 			// Get credentials and initialize API
-			const credentials = await this.getCredentials('yandex360OAuth2Api');
+			const credentials = await this.getCredentials('yandexOAuth2Api');
 			const api = initializeYandexDiskApi(credentials);
 
 			// State management
@@ -261,7 +261,7 @@ export class Yandex360DiskTrigger implements INodeType {
 
 			// Otherwise, wrap it
 			throw new NodeApiError(this.getNode(), error as any, {
-				message: 'An error occurred in Yandex 360 Disk Trigger',
+				message: 'An error occurred in Yandex  Disk Trigger',
 			});
 		}
 	}

@@ -15,23 +15,23 @@ import {
 	PARAMS,
 } from './types';
 
-export class Yandex360Disk implements INodeType {
+export class YandexDisk implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Yandex 360 Disk',
-		name: 'yandex360Disk',
+		displayName: 'Yandex  Disk',
+		name: 'yandexDisk',
 		icon: 'file:disk.svg',
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["resource"] + ": " + $parameter["operation"]}}',
-		description: 'Interact with Yandex 360 Disk',
+		description: 'Interact with Yandex Disk',
 		defaults: {
-			name: 'Yandex 360 Disk',
+			name: 'Yandex  Disk',
 		},
 		inputs: ['main'],
 		outputs: ['main'],
 		credentials: [
 			{
-				name: 'yandex360OAuth2Api',
+				name: 'yandexOAuth2Api',
 				required: true,
 			},
 		],
@@ -408,7 +408,7 @@ export class Yandex360Disk implements INodeType {
 
 		try {
 			// Get credentials and initialize API
-			const credentials = await this.getCredentials('yandex360OAuth2Api');
+			const credentials = await this.getCredentials('yandexOAuth2Api');
 			const api = initializeYandexDiskApi(credentials);
 
 			// Process each input item
@@ -464,7 +464,7 @@ export class Yandex360Disk implements INodeType {
 
 			// Otherwise, wrap it
 			throw new NodeApiError(this.getNode(), error as any, {
-				message: 'An error occurred in Yandex 360 Disk node',
+				message: 'An error occurred in Yandex  Disk node',
 			});
 		}
 	}

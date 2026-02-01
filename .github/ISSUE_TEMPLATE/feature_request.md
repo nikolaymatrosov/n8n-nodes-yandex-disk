@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest a new feature or improvement for n8n nodes for Yandex 360
+about: Suggest a new feature or improvement for n8n nodes for Yandex Disk
 title: '[FEATURE] '
 labels: 'enhancement'
 assignees: ''
@@ -12,14 +12,14 @@ A clear and concise description of what the problem is. Ex. I'm trying to build 
 
 **Type of feature request**
 
-- [ ] New Yandex 360 service node
+- [ ] New Yandex Disk service node
 - [ ] New operation for existing node
 - [ ] New credential type
 - [ ] Improvement to existing functionality
 - [ ] Other (please specify)
 
 **Which node/service does this relate to?**
-Specify the node or Yandex 360 service (e.g., YandexCloudFunctions, a new service like YandexCloudVision, etc.)
+Specify the node or Yandex Disk
 
 **Describe the solution you'd like**
 A clear and concise description of what you want to happen. For example:
@@ -29,13 +29,7 @@ A clear and concise description of what you want to happen. For example:
 - What should the node output?
 
 **Use case**
-Describe your use case and how this feature would help you build better workflows with n8n and Yandex 360.
-
-**Yandex 360 API reference** (if applicable)
-Link to the relevant Yandex 360 API documentation:
-
-- API docs: [URL]
-- Service: [Service name]
+Describe your use case and how this feature would help you build better workflows with n8n and Yandex Disk.
 
 **Describe alternatives you've considered**
 A clear and concise description of any alternative solutions or workarounds you've considered, such as:

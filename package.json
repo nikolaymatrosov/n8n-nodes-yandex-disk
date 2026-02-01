@@ -1,7 +1,7 @@
 {
-  "name": "@nikolaymatrosov/n8n-nodes-yandex360",
-  "version": "0.1.1",
-  "description": "n8n nodes for Yandex 360 services",
+  "name": "n8n-nodes-yandex-disk",
+  "version": "1.0.0",
+  "description": "n8n nodes for Yandex Disk",
   "keywords": [
     "n8n-community-node-package"
   ],
@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/nikolaymatrosov/n8n-nodes-yandex360.git"
+    "url": "https://github.com/nikolaymatrosov/n8n-nodes-yandex-disk.git"
   },
   "engines": {
     "node": ">=22.15.0"
@@ -39,11 +39,11 @@
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
-      "dist/credentials/Yandex360OAuth2Api.credentials.js"
+      "dist/credentials/YandexOAuth2Api.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/Yandex360Disk/Yandex360Disk.node.js",
-      "dist/nodes/Yandex360Disk/Yandex360DiskTrigger.node.js"
+      "dist/nodes/YandexDisk/YandexDisk.node.js",
+      "dist/nodes/YandexDisk/YandexDiskTrigger.node.js"
     ]
   },
   "devDependencies": {

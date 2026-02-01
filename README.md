@@ -1,7 +1,7 @@
 
-![Banner](./assets/yandex360_n8n.svg)
+![Banner](./assets/disk_n8n.svg)
 
-# n8n-nodes-yandex360 Package Description
+# n8n-nodes-yandex-disk Package Description
 
 Integration package for working with Yandex 360 services in n8n.
 
@@ -76,13 +76,13 @@ Monitor Yandex 360 Disk for file and folder changes.
 1. Open n8n
 2. Go to **Settings** > **Community Nodes**
 3. Select **Install**
-4. Enter `@nikolaymatrosov/n8n-nodes-yandex360`
+4. Enter `n8n-nodes-yandex-disk`
 5. Click **Install**
 
 ### Manual Installation
 
 ```bash
-npm install @nikolaymatrosov/n8n-nodes-yandex360
+npm install n8n-nodes-yandex-disk
 ```
 
 ---
@@ -114,6 +114,6 @@ To use these nodes, you need a Yandex 360 OAuth token.
 - [n8n Documentation](https://docs.n8n.io/)
 - [Yandex 360 Disk API Documentation](https://yandex.com/dev/disk/rest/)
 - [Yandex OAuth Documentation](https://yandex.com/dev/id/doc/en/)
-- [GitHub Repository](https://github.com/nikolaymatrosov/n8n-nodes-yandex360)
+- [GitHub Repository](https://github.com/nikolaymatrosov/n8n-nodes-yandex-disk)
 
 ---

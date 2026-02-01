@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Yandex 360 Disk Node**: New node for interacting with Yandex 360 Disk storage
+- **Yandex Disk Node**: New node for interacting with Yandex Disk storage
   - File operations: Upload, Download, Delete, Copy, Move, Get Info, Publish, Unpublish
   - Folder operations: Create, List, Delete, Get Info, Publish, Unpublish
   - Binary data support for file upload and download
